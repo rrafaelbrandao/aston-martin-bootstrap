@@ -1,0 +1,46 @@
+/* Geral */
+* {
+    /* Dimensões */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Textos */
+    font-family: "Roboto", sans-serif;
+}
+
+p {
+    /* Textos */
+    font-size: 1rem;
+}
+
+/* Header */
+header,
+.navbar {
+    min-height: 15vh;
+    background-color: #005A50;
+}
+
+.navegacao-cabecalho {
+    list-style: none;
+    font-weight: 500;
+    font-size: 1.5rem;
+}
+
+.navegacao-cabecalho .nav-link {
+    margin: 10px 0;
+    border-bottom: 3px solid transparent;
+    transition: 0.5s;
+}
+
+.navegacao-cabecalho .nav-link:hover {
+    color: #ffffff;
+    border-bottom: 3px solid #003831;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+}
