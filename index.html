@@ -5,6 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aston Martin Vantage</title>
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Michroma&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 
     <!-- CSS do Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
@@ -44,19 +50,188 @@
     </header>
 
     <main>
-        <!-- Home -->
-        <section id="Home" class="bg-secondary-subtle">
+        <!-- Hero -->
+        <section id="hero" class="min-vh-100 d-flex align-items-center bg-secondary-subtle">
             <div class="container">
-                <div class="hero">
-                    <div class="row">
-                        <div class="col-md-12">
-                            <h1 class="text-center">Aston Martin</h1>
-                        </div>
-                        <div class="col-md-12">
-                            <img class="w-75 d-block mx-auto" src="img/banner.png" alt="Aston Martin Vantage"> 
+                <div class="row">
+                    <div class="col-md-12">
+                        <img class="w-75 d-block mx-auto" src="img/banner.png" alt="Aston Martin Vantage">
+                    </div>
+                    <div class="col-md-12">
+                        <h1 class="text-center">Aston Martin Vantage</h1>
+                    </div>
+                    <div class="col-md-12">
+                        <p class="text-center fs-4 dark">Feito para ser admirado. Criado para ser ouvido.</p>
+                        <p class="text-center fs-6 text-secondary w-75 mx-auto">Há carros que levam você ao destino. O
+                            Vantage V12 faz você esquecer que tinha um. Sob o capô longo, doze cilindros aguardam o
+                            primeiro toque para transformar silêncio em trovão. Cada linha foi esculpida para cortar o
+                            vento, e cada detalhe, para prender o olhar. Britânico na elegância, indomável no
+                            temperamento.</p>
+                    </div>
+                    <div class="botoes d-flex justify-content-center gap-4">
+                        <a class="btn fs-5 w-25" href="#">Galeria</a>
+                        <a class="btn fs-5 w-25" href="#">Ficha Técnica</a>
+                        <a class="btn fs-5 w-25" href="#">Agendar Test Drive</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria -->
+        <section id="galeria" class="min-vh-100 bg-light">
+            <div class="container">
+                <div class="col-md-12">
+                    <h2 class="text-center dark">Cada detalhe, uma obra</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img class="card-img-top object-fit-cover" src="img/card-1.jpeg" alt="Motor V12">
+                            <div class="card-body d-flex flex-column gap-2">
+                                <span class="badge text-bg-warning align-self-start">Performance</span>
+                                <h3 class="card-title fs-4">Motor V12</h3>
+                                <p class="card-text text-secondary">Doze cilindros que entregam força e um ronco
+                                    inconfundível.</p>
+                                <a class="btn btn-outline-dark mt-auto" href="#">Saiba mais</a>
+                            </div>
                         </div>
                     </div>
-                   
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img class="card-img-top object-fit-cover" src="img/card-2.jpeg" alt="Frente do carro">
+                            <div class="card-body d-flex flex-column gap-2">
+                                <span class="badge text-bg-dark align-self-start">Design</span>
+                                <h3 class="card-title fs-4">Clássico</h3>
+                                <p class="card-text text-secondary">A grade marcante que identifica um Aston Martin de
+                                    longe.</p>
+                                <a class="btn btn-outline-dark mt-auto" href="#">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img class="card-img-top object-fit-cover" src="img/card-3.jpeg"
+                                alt="Foto de perfil do carro">
+                            <div class="card-body d-flex flex-column gap-2">
+                                <span class="badge text-bg-dark align-self-start">Design</span>
+                                <h3 class="card-title fs-4">Perfil</h3>
+                                <p class="card-text text-secondary">Capô longo e linhas fluidas em uma silhueta
+                                    esportiva.</p>
+                                <a class="btn btn-outline-dark mt-auto" href="#">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img class="card-img-top object-fit-cover" src="img/card-4.jpeg" alt="Motor V12">
+                            <div class="card-body d-flex flex-column gap-2">
+                                <span class="badge text-bg-dark align-self-start">Design</span>
+                                <h3 class="card-title fs-4">Elegância</h3>
+                                <p class="card-text text-secondary">Formas musculosas que mantêm a presença até na
+                                    despedida.</p>
+                                <a class="btn btn-outline-dark mt-auto" href="#">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img class="card-img-top object-fit-cover" src="img/card-5.jpeg" alt="Motor V12">
+                            <div class="card-body d-flex flex-column gap-2">
+                                <span class="badge text-bg-secondary align-self-start">Interior</span>
+                                <h3 class="card-title fs-4">Cockpit</h3>
+                                <p class="card-text text-secondary">Comandos voltados para quem está ao volante.</p>
+                                <a class="btn btn-outline-dark mt-auto" href="#">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img class="card-img-top object-fit-cover" src="img/card-6.jpeg" alt="Frente do carro">
+                            <div class="card-body d-flex flex-column gap-2">
+                                <span class="badge text-bg-secondary align-self-start">Interior</span>
+                                <h3 class="card-title fs-4">Bancos</h3>
+                                <p class="card-text text-secondary">Apoio firme e acabamento caprichado para longos
+                                    trajetos.</p>
+                                <a class="btn btn-outline-dark mt-auto" href="#">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img class="card-img-top object-fit-cover" src="img/card-7.jpeg"
+                                alt="Foto de perfil do carro">
+                            <div class="card-body d-flex flex-column gap-2">
+                                <span class="badge text-bg-secondary align-self-start">Interior</span>
+                                <h3 class="card-title fs-4">Volante</h3>
+                                <p class="card-text text-secondary">Pegada precisa e contato direto com a estrada.</p>
+                                <a class="btn btn-outline-dark mt-auto" href="#">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img class="card-img-top object-fit-cover" src="img/card-8.jpeg" alt="Motor V12">
+                            <div class="card-body d-flex flex-column gap-2">
+                                <span class="badge text-bg-warning align-self-start">Performance</span>
+                                <h3 class="card-title fs-4">Rodas</h3>
+                                <p class="card-text text-secondary">Visual agressivo e leveza para respostas mais ágeis.
+                                </p>
+                                <a class="btn btn-outline-dark mt-auto" href="#">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img class="card-img-top object-fit-cover" src="img/card-9.jpeg" alt="Motor V12">
+                            <div class="card-body d-flex flex-column gap-2">
+                                <span class="badge text-bg-warning align-self-start">Performance</span>
+                                <h3 class="card-title fs-4">Freios</h3>
+                                <p class="card-text text-secondary">Potência de parada à altura da potência do motor.
+                                </p>
+                                <a class="btn btn-outline-dark mt-auto" href="#">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img class="card-img-top object-fit-cover" src="img/card-10.jpeg" alt="Frente do carro">
+                            <div class="card-body d-flex flex-column gap-2">
+                                <span class="badge text-bg-success align-self-start">Tecnologia</span>
+                                <h3 class="card-title fs-4">Iluminação</h3>
+                                <p class="card-text text-secondary">Faróis que unem visibilidade e assinatura visual.
+                                </p>
+                                <a class="btn btn-outline-dark mt-auto" href="#">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img class="card-img-top object-fit-cover" src="img/card-11.jpeg"
+                                alt="Foto de perfil do carro">
+                            <div class="card-body d-flex flex-column gap-2">
+                                <span class="badge text-bg-success align-self-start">Tecnologia</span>
+                                <h3 class="card-title fs-4">Aerodinâmica</h3>
+                                <p class="card-text text-secondary">Cada curva ajuda o ar a trabalhar a favor do carro.
+                                </p>
+                                <a class="btn btn-outline-dark mt-auto" href="#">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="card h-100">
+                            <img class="card-img-top object-fit-cover" src="img/card-12.jpeg" alt="Motor V12">
+                            <div class="card-body d-flex flex-column gap-2">
+                                <span class="badge text-bg-danger align-self-start">Herança</span>
+                                <h3 class="card-title fs-4">Tradição</h3>
+                                <p class="card-text text-secondary">Elegância britânica que atravessa gerações.
+                                </p>
+                                <a class="btn btn-outline-dark mt-auto" href="#">Saiba mais</a>
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </section>

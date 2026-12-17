@@ -6,13 +6,16 @@
     box-sizing: border-box;
 }
 
-body {
-    /* Textos */
-    font-family: "Roboto", sans-serif;
+h1,
+h2,
+h3 {
+    font-family: "Michroma", sans-serif;
 }
 
+body,
 p {
     /* Textos */
+    font-family: "Roboto", sans-serif;
     font-size: 1rem;
 }
 
@@ -32,7 +35,7 @@ header,
 .navegacao-cabecalho .nav-link {
     margin: 10px 0;
     border-bottom: 3px solid transparent;
-    transition: 0.5s;
+    transition: 0.6s;
 }
 
 .navegacao-cabecalho .nav-link:hover {
@@ -43,4 +46,89 @@ header,
 .logo img {
     width: 150px;
     height: auto;
+}
+
+/* Hero */
+#hero h1 {
+    /* Dimensões */
+    margin: 30px 0;
+
+    /* Textos */
+    font-size: 52px;
+    font-weight: bolder;
+    color: #003831;
+}
+
+#hero p {
+    /* Dimensões */
+    margin-bottom: 30px;
+
+    /* Textos */
+    font-weight: 400;
+}
+
+#hero .btn {
+    /* Dimensões */
+    padding: 10px 20px;
+    transition: .6s;
+    border: 2px solid #003831;
+
+    /* Estilos */
+    --bs-btn-bg: #003831;
+    --bs-btn-color: rgba(255, 255, 255, 0.55);
+    --bs-btn-border-color: #003831;
+
+    --bs-btn-hover-bg: #ffffff;
+    --bs-btn-hover-color: #003831;
+    --bs-btn-hover-border: #003831;
+}
+
+#hero .botoes {
+    /* Dimensões */
+    margin-bottom: 30px;
+}
+
+/* Galeria */
+#galeria h2 {
+    /* Dimensões */
+    margin: 30px 0;
+
+    /* Textos */
+    font-size: 32px;
+    font-weight: 600;
+}
+
+#galeria .card {
+    transition: border-color 0.6s ease, box-shadow 0.6s ease;
+}
+
+#galeria .card:hover {
+    border-color: #005A50;
+    box-shadow: 0 0 0 2px #005A50;
+}
+
+#galeria h3 {
+    /* Textos */
+    color: #005A50;
+    font-weight: 600;
+}
+
+#galeria .card-img-top {
+    height: 200px;
+}
+
+#galeria .btn {
+    /* Dimensões */
+    padding: 10px 20px;
+    transition: .5s;
+    border: 2px solid #003831;
+
+    /* Estilos */
+    --bs-btn-bg: #003831;
+    --bs-btn-color: #ffffff;
+    --bs-btn-border-color: #003831;
+
+    --bs-btn-hover-bg: #ffffff;
+    --bs-btn-hover-color: #003831;
+    --bs-btn-hover-border: #003831;
 }
